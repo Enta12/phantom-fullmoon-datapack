@@ -9,4 +9,4 @@ scoreboard players operation #ticks fullmoon %= #cycle fullmoon
 execute if score #ticks fullmoon matches 0 run gamerule minecraft:spawn_phantoms true
 execute unless score #ticks fullmoon matches 0 run gamerule minecraft:spawn_phantoms false
 
-schedule function fullmoon:check 100t
+schedule function fullmoon:check 600t
